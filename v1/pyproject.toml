@@ -38,6 +38,8 @@ huggingface_hub = { version = ">=0.23.0", extras = ["cli"] }
 scikit-learn = ">=1.2.2"
 typer = ">=0.12.3"
 wandb = ">=0.17.5"
+# Keep the locked protobuf version available to PAX and wandb on Linux.
+protobuf = { version = "3.19.6", markers = 'sys_platform == "linux"' }
 absl-py = ">=1.4.0"
 safetensors = "^0.5.3"
 

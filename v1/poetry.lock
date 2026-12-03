@@ -4503,7 +4503,6 @@ description = "Protocol Buffers"
 optional = false
 python-versions = ">=3.5"
 groups = ["main"]
-markers = "sys_platform != \"linux\""
 files = [
     {file = "protobuf-3.19.6-cp310-cp310-manylinux2014_aarch64.whl", hash = "sha256:010be24d5a44be7b0613750ab40bc8b8cedc796db468eae6c779b395f50d1fa1"},
     {file = "protobuf-3.19.6-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:11478547958c2dfea921920617eb457bc26867b0d1aa065ab05f35080c5d9eb6"},
@@ -7284,4 +7283,4 @@ torch = ["torch"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.10,<3.12"
-content-hash = "8f4d2be7ea72e18571d818df97e84ccf6e3057435c2988fdb8c7db29e6e3fbac"
+content-hash = "aca4532d3a87e0a7e017a3f3839601df32a5b1b63934007442654ee8edb586ef"
